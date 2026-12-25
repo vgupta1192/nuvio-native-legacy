@@ -1,5 +1,5 @@
 name: Build Nuvio Native Legacy Android (upstream release sync)
-# sync-pulse: v2.1.0 2026-12-24T19:30:06Z
+# sync-pulse: v2.1.0 2026-12-25T02:00:07Z
 
 on:
   push:
